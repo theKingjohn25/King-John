@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King John - Roti Terbaik</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #F5F5F5; /* Abu-abu muda untuk latar elegan */
+            color: #333333; /* Abu-abu gelap untuk teks */
+        }
+        header {
+            background-color: #FFD700; /* Kuning emas untuk header */
+            color: #000000; /* Hitam untuk kontras */
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #FFFFFF;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        nav a {
+            color: #FFD700; /* Kuning untuk link */
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #FFA500; /* Oranye untuk hover */
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #FFFFFF; /* Putih untuk konten */
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan halus untuk elegan */
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .menu-item {
+            background-color: #FFFFFF;
+            color: #333333;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+            border: 1px solid #E0E0E0;
+        }
+        form {
+            background-color: #FFFFFF;
+            color: #333333;
+            padding: 20px;
+            border-radius: 5px;
+            border: 1px solid #E0E0E0;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #CCCCCC;
+            border-radius: 3px;
+            background-color: #FFFFFF;
+            color: #333333;
+        }
+        button {
+            background-color: #FFD700; /* Kuning untuk tombol */
+            color: #000000; /* Hitam untuk teks */
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #FFA500; /* Oranye untuk hover */
+        }
+        .map-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #FFD700; /* Kuning emas untuk footer */
+            color: #000000; /* Hitam */
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>King John</h1>
+        <p>Roti John Terlezat di Kota – Segar, Enak, dan Murah!</p>
+    </header>
+    
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#pemesanan">Pemesanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+    
+    <section id="tentang">
+        <h2>Tentang Kami</h2>
+        <p>Selamat datang di King John, tempat terbaik untuk menikmati roti John yang dibuat dengan bahan berkualitas tinggi. Kami menyajikan berbagai varian roti John yang cocok untuk sarapan, camilan, atau hidangan utama.</p>
+    </section>
+    
+    <section id="menu">
+        <h2>Menu Kami</h2>
+        <div class="menu">
+            <div class="menu-item">
+                <h3>Roti John Klasik</h3>
+                <p>Rp 15.000</p>
+                <p>Roti dengan telur, daging, dan sayuran.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Roti John Ayam</h3>
+                <p>Rp 18.000</p>
+                <p>Roti dengan ayam suwir dan rempah.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Roti John Keju</h3>
+                <p>Rp 20.000</p>
+                <p>Roti dengan keju leleh dan topping spesial.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="pemesanan">
+        <h2>Form Pemesanan</h2>
+        <p>Isi form di bawah ini untuk memesan roti John favorit Anda. Kami akan menghubungi Anda segera!</p>
+        <form action="mailto:info@kingjohn.com" method="post" enctype="text/plain">
+            <label for="nama">Nama Lengkap:</label>
+            <input type="text" id="nama" name="nama" required>
+            
+            <label for="telepon">Nomor Telepon:</label>
+            <input type="tel" id="telepon" name="telepon" required>
+            
+            <label for="alamat">Alamat Pengiriman:</label>
+            <textarea id="alamat" name="alamat" rows="3" required></textarea>
+            
+            <label for="roti">Pilih Roti:</label>
+            <select id="roti" name="roti" required>
+                <option value="">-- Pilih --</option>
+                <option value="Klasik">Roti John Klasik (Rp 15.000)</option>
+                <option value="Ayam">Roti John Ayam (Rp 18.000)</option>
+                <option value="Keju">Roti John Keju (Rp 20.000)</option>
+            </select>
+            
+            <label for="jumlah">Jumlah:</label>
+            <input type="number" id="jumlah" name="jumlah" min="1" required>
+            
+            <label for="catatan">Catatan Tambahan (opsional):</label>
+            <textarea id="catatan" name="catatan" rows="2"></textarea>
+            
+            <button type="submit">Kirim Pemesanan</button>
+        </form>
+    </section>
+    
+    <section id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>Alamat: Jl. Roti No. 123, Kota Anda</p>
+        <p>Telepon: 0812-3456-7890</p>
+        <p>Email: info@kingjohn.com</p>
+        <div class="map-container">
+            <h3>Lokasi Kami</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.816666!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x1234567890abcdef!2sJl.%20Roti%20No.%20123%2C%20Kota%20Anda!5e0!3m2!1sen!2sid!4v1690000000000!5m2!1sen!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 King John. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
